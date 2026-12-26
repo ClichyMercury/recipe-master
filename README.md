@@ -37,6 +37,8 @@ npm run dev:all
 
 Le site est sur [localhost:5173](http://localhost:5173) et l'API sur [localhost:3001](http://localhost:3001). Pour les lancer séparément : `npm run dev` et `npm run api`.
 
+Pour essayer un compte : `demo@example.com` / `demo1234`.
+
 ## Comment c'est fait
 
 - **Faux backend** : JSON Server fournit une API REST à partir de `db.json`.
